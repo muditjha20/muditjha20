@@ -133,14 +133,6 @@
 
 ---
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=muditjha20&theme=tokyo-night&area=true&hide_border=true" />
-</p>
-
----
-
 ### 🔥 GitHub Streak
 
 <p align="center">
