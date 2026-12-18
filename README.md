@@ -120,18 +120,31 @@
 
 ---
 
-### 📈 Contribution Graph
+### 💻 Coding Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muditjha20&theme=tokyo-night&area=true&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muditjha20&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muditjha20&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=muditjha20&theme=tokyonight&utcOffset=-4" />
 </p>
 
 ---
 
-### 🏆 GitHub Trophy
+### 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muditjha20&theme=darkhub&no-bg=true&no-frame=true&title=MultiLanguage,Commits,Repositories,Stars,PullRequest,Experience" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=muditjha20&theme=tokyo-night&area=true&hide_border=true" />
+</p>
+
+---
+
+### 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=muditjha20&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
