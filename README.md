@@ -23,7 +23,7 @@
 - 💼 Former **Tutor/TA - Computer Science** & **IT Helpdesk Technician** @ University of Richmond, USA *(Aug 2025 – May 2026)*
 - 🎓 **B.Sc. Computer Science, First Class Honours** @ The University of the West Indies, St. Augustine (GPA: 4.23/4.30)
 - 🌎 **ICPC Latin America Championship 2027 Qualifier** — Representing Trinidad and Tobago and UWI in Mexico.
-- 🏆 ICPC National Champion (Trinidad and Tobago) & ICPC USA Gold Medalist (Mid-Atlantic Regional)
+- 🏆 **ICPC National Champion** (Trinidad and Tobago) & **ICPC USA Gold Medalist** (Mid-Atlantic Regional)
 - 🎓 Former Visiting Student @ University of Richmond, USA *(Jan 2025 – May 2026)*
 - 🔬 Research interests in Applied Machine Learning, AI Agents, and Distributed Systems.
 - 🎯 10+ projects across Full-Stack, AI/ML, Operating Systems, and Algorithms.  
@@ -101,14 +101,12 @@
 
 ### 🏅 Honors & Highlights
 - 🌎 ICPC Latin America Championship 2027 Qualifier – Representing Trinidad and Tobago & UWI in Mexico
-- 🏆 ICPC Caribbean Finals 2026 – National Champions, 1st in Trinidad and Tobago
-- 🥇 ICPC USA Mid-Atlantic Regional Contest 2025 – Gold Medal, Site Winner & 7th Overall in the Region (USA)
+- 🏆 ICPC Caribbean Finals 2026 – National Champion, 1st in Trinidad and Tobago
+- 🥇 ICPC USA Mid-Atlantic Regional Contest 2025 – Gold Medal
 - 🥈 ICPC Caribbean Qualifier 2024 – Silver Medal, 2nd Nationally (Trinidad and Tobago)
-- 🎓 First Class Honours in Computer Science @ UWI (4.23/4.30 GPA)
 - 🏆 Highest GPA in Computer Science @ UWI (2026)
-- 🥇 National Science Olympiad, Gold Medal – Delhi Public School, India  
 - 🏆 3x Dean's List + A-List honor @ University of Richmond  
-- 🧑‍🏫 Former CS Tutor + IT Technician @ UR | Mentor, Developer, Problem Solver  
+- 🥇 National Science Olympiad, Gold Medal – Delhi Public School, India   
 - 🎶 Indian Classical Vocalist – Trained in Dhrupad Tradition
 
 ---
