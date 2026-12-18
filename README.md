@@ -5,7 +5,7 @@
 
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2000&pause=1000&center=true&vCenter=true&width=460&lines=Hi%2C+I'm+Mudit+Mayank+Jha!;%7C+AI+Enthusiast+%7C+Aspiring+SWE+|" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2000&pause=1000&center=true&vCenter=true&width=460&lines=Hi%2C+I'm+Mudit+Mayank+Jha!;%7C+Data+Engineer+%40+Gildan+%7C;%7C+AI+%26+Machine+Learning+%7C" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -18,12 +18,15 @@
 ---
 
 ### 🚀 About Me
-- 🎓 Visiting Student @ University of Richmond (USA)
-- 🥇 ICPC Gold Medal - USA Mid Atlantic Regional Contest
-- 💼 Software Engineering Intern at Gildan
-- 💼 **Tutor - Computer Science** & **IT Helpdesk Technician** @ University of Richmond *(Aug 2025 – May 2026)*
-- 🏆 **National Science Olympiad Gold Medalist** @ Delhi Public School (India)  
-- 🎯 10+ projects accross Full-Stack, AI/ML, Operating Systems, and Algorithms.  
+- 💼 **Data Engineer @ Gildan** — Enterprise AI, LLM agents, semantic data modeling, and AI observability.
+- 💼 Former **SWE/Web Intern @ Gildan** *(May – Aug 2026)*
+- 💼 Former **Tutor/TA - Computer Science** & **IT Helpdesk Technician** @ University of Richmond *(Aug 2025 – May 2026)*
+- 🎓 **B.Sc. Computer Science, First Class Honours** @ The University of the West Indies, St. Augustine (GPA: 4.23/4.30)
+- 🌎 **ICPC Latin America Championship 2027 Qualifier** — Representing Trinidad and Tobago and UWI in Mexico.
+- 🏆 ICPC National Champion (Trinidad and Tobago) & ICPC USA Gold Medalist (Mid-Atlantic Regional)
+- 🎓 Former Visiting Student @ University of Richmond, USA *(Jan 2025 – May 2026)*
+- 🔬 Research interests in Applied Machine Learning, AI Agents, and Distributed Systems.
+- 🎯 10+ projects across Full-Stack, AI/ML, Operating Systems, and Algorithms.  
 
 ---
 
@@ -41,6 +44,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![MIPS](https://img.shields.io/badge/MIPS%20Assembly-5C2D91?style=for-the-badge&logo=gnuemacs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ---
 
@@ -50,6 +54,13 @@
 ![Python Sockets](https://img.shields.io/badge/Python%20Socket-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=openai&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Snowflake Cortex](https://img.shields.io/badge/Snowflake_Cortex-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
@@ -61,25 +72,43 @@
 ![Swing](https://img.shields.io/badge/Swing-007396?style=for-the-badge&logo=java&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
 
 
 
 ---
 
 ### 🧠 Recent Projects
-- **Kernel Canary++** – Real-time log anomaly detector (Isolation Forest, Microsoft NNI, SHAP, Flask API)
-- **ML Talent Predictor** – XGBoost classifier, SHAP explainability, Flask deployment, Azure-style workflow  
+- **Enterprise AI Agents @ Gildan** – AI agent optimization, tool routing, semantic views, SQL accuracy, evaluation, and observability using Snowflake Cortex.
+- **Dengue Early Warning Research** – ML-based dengue risk prediction using ovitrap surveillance data from Brazil; 1,497 municipality-weeks, with AUPRC reaching 0.884 in municipal experiments.
+- **Flight Fare Prediction** – Neural network + XGBoost ensemble trained on flight data (10,462 records, R² of 0.881).
+- **QR Code Management Platform @ Gildan** – Full-stack QR redirection and analytics platform using Symfony, Angular, MariaDB, and Redis.
+- **Multi-Robot Communication** – Robotics independent study @ University of Richmond using C++ and Python for multi-robot communication and human-robot interaction.
+- **Agentic Browser** – AI-powered browser automation using LangChain and WebSockets.
+- **LookSmith** – Gesture-driven application using OpenCV, MediaPipe, and Godot, supporting 20+ gestures.
+- **Kernel Canary++** – Real-time log anomaly detector (Isolation Forest, Microsoft NNI, SHAP, Flask API); 96% recall and 0.91 F1 score across 100,000+ logs.
+- **ML Talent Predictor** – XGBoost classifier, SHAP explainability, Flask deployment, Azure-style workflow (19,000+ profiles).  
 - **Kanban Board Web App** – React + TypeScript frontend, ASP.NET Core backend, PostgreSQL  
 - **DNA Sequence Matcher** – Java implementation of Needleman-Wunsch DP with scoring matrix + gap penalties  
-- **ML RAG Assistant** - Chatbot built with python and Open AI API to answer questions from a Research paper 
+- **ML RAG Assistant** – Chatbot built with Python and OpenAI API to answer questions from a research paper  
 - **Multi-Stop Route Optimizer** – Streamlit UI, OpenStreetMap geocoding, TSP optimization, OSRM API
 
 ---
 
 ### 🏅 Honors & Highlights
-- 🥇 NSO Gold Medal – Delhi Public School, India  
-- 🏆 Dean's List + A-List @ University of Richmond  
-- 🧑‍🏫 CS Tutor + IT Technician @ UR | Mentor, Developer, Problem Solver  
+- 🌎 ICPC Latin America Championship 2027 Qualifier – Representing Trinidad and Tobago & UWI in Mexico
+- 🏆 ICPC Caribbean Finals 2026 – National Champions, 1st in Trinidad and Tobago
+- 🥇 ICPC USA Mid-Atlantic Regional Contest 2025 – Gold Medal, Site Winner & 7th Overall in the Region (USA)
+- 🥈 ICPC Caribbean Qualifier 2024 – Silver Medal, 2nd Nationally (Trinidad and Tobago)
+- 🎓 First Class Honours in Computer Science @ UWI (4.23/4.30 GPA)
+- 🏆 Highest GPA in Computer Science @ UWI (2026)
+- 🥇 National Science Olympiad, Gold Medal – Delhi Public School, India  
+- 🏆 3x Dean's List + A-List honor @ University of Richmond  
+- 🧑‍🏫 Former CS Tutor + IT Technician @ UR | Mentor, Developer, Problem Solver  
 - 🎶 Indian Classical Vocalist – Trained in Dhrupad Tradition
 
 ---
