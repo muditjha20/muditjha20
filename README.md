@@ -20,7 +20,7 @@
 ### 🚀 About Me
 - 💼 **Data Engineer @ Gildan** — Enterprise AI, LLM agents, semantic data modeling, and AI observability.
 - 💼 Former **SWE/Web Intern @ Gildan** *(May – Aug 2026)*
-- 💼 Former **Tutor/TA - Computer Science** & **IT Helpdesk Technician** @ University of Richmond *(Aug 2025 – May 2026)*
+- 💼 Former **Tutor/TA - Computer Science** & **IT Helpdesk Technician** @ University of Richmond, USA *(Aug 2025 – May 2026)*
 - 🎓 **B.Sc. Computer Science, First Class Honours** @ The University of the West Indies, St. Augustine (GPA: 4.23/4.30)
 - 🌎 **ICPC Latin America Championship 2027 Qualifier** — Representing Trinidad and Tobago and UWI in Mexico.
 - 🏆 ICPC National Champion (Trinidad and Tobago) & ICPC USA Gold Medalist (Mid-Atlantic Regional)
